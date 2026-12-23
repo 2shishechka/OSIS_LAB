@@ -1,0 +1,6 @@
+# Ежедневный перезапуск веб-сервера Apache в 03:00
+SHELL=/bin/sh
+PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
+
+# мин час день месяц день_недели пользователь команда
+0 3 * * * root systemctl restart apache2 >> /var/log/apache2-restart.log 2>&1

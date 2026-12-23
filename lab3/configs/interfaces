@@ -1,0 +1,15 @@
+# /etc/network/interfaces — конфигурация сети Debian (ifupdown)
+# Интерфейс enp0s3 (сетевой мост VirtualBox) — статический IP-адрес
+
+# Петлевой интерфейс
+auto lo
+iface lo inet loopback
+
+# Основной сетевой интерфейс: статический адрес 172.27.22.200/24
+auto enp0s3
+iface enp0s3 inet static
+    address 172.27.22.200
+    netmask 255.255.255.0
+    gateway 172.27.22.1
+    metric 300
+    dns-nameservers 10.0.3.3 8.8.8.8

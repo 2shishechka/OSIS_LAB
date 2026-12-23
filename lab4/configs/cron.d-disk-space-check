@@ -1,0 +1,2 @@
+# Lab4: check disk usage every 5 minutes (threshold 80 percent)
+*/5 * * * * root /usr/local/bin/disk_check.sh
